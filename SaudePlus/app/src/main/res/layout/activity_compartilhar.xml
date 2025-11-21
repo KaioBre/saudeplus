@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Compartilhar Dados"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"
+        android:textColor="#333"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Envie um resumo dos seus medicamentos e próximas consultas para um familiar, cuidador ou médico."
+        android:textSize="16sp"
+        android:layout_marginBottom="40dp"
+        android:lineSpacingExtra="4dp"
+        android:textColor="#666"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📲"
+        android:textSize="60sp"
+        android:gravity="center"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnEnviarZap"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Enviar via WhatsApp / Email"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="#009688"
+        android:textColor="#FFF"/>
+
+</LinearLayout>
